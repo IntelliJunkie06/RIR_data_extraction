@@ -1,0 +1,10 @@
+rirenv
+rirenv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+afrinic_whois/
+apnic_whois/
+lacnic_whois/
+ripe_whois/
